@@ -1,0 +1,8 @@
+{
+  "googleSheets": {
+    "enabled": true,
+    "webhookUrl": "",
+    "sheetName": "EstatePersona_Enquiries",
+    "notes": "Central endpoint for storing all website enquiries in Google Sheets. Paste your deployed Google Apps Script Web App URL into webhookUrl to go live."
+  }
+}

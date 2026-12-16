@@ -1,0 +1,360 @@
+[
+  {
+    "id": "prop-01",
+    "slug": "the-aurelia-travertine-penthouse",
+    "title": "The Aurelia Travertine Penthouse",
+    "category": "Luxury Residence",
+    "status": "Available for Private Viewing",
+    "location": "Golf Course Road, Gurugram",
+    "price": 185000000,
+    "priceLabel": "₹18.50 Cr (Indicative Demo)",
+    "area": "6,450 sq. ft.",
+    "areaSqFt": 6450,
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "propertyType": "Penthouse",
+    "featured": true,
+    "demoLabel": "Sample Concept Listing",
+    "aspectRatio": "landscape",
+    "images": [
+      {
+        "src": "/images/properties/aurelia-penthouse.jpg",
+        "alt": "The Aurelia Travertine Penthouse sunlit minimalist living salon overlooking city skyline"
+      },
+      {
+        "src": "/images/properties/fairway-sky-residence.jpg",
+        "alt": "Private twilight sky terrace overlooking lush greens"
+      },
+      {
+        "src": "/images/properties/solstice-duplex.jpg",
+        "alt": "Double-height sculptural interior corridor with natural oak finishes"
+      }
+    ],
+    "shortDescription": "A full-floor sky residence clad in honed Roman travertine, framing uninterrupted golden-hour horizons across 270 degrees.",
+    "description": [
+      "Occupying an entire upper floor in one of Golf Course Road's quietest low-density towers, The Aurelia Travertine Penthouse is conceived as an architectural sanctuary above the city.",
+      "Designed around quiet materiality—honed travertine feature walls, brushed bronze hardware, and floor-to-ceiling low-iron acoustic glazing—the residence balances gallery-like stillness with effortless family entertaining.",
+      "This sample listing illustrates how EstatePersona presents high-value residential inventory with narrative restraint, verifiable layout clarity, and direct private-viewing enquiry."
+    ],
+    "amenities": [
+      "Private Keyed Elevator Foyer",
+      "Wrap-Around Sun Terrace",
+      "Honed Travertine & Wide-Plank Oak Finishes",
+      "Chef's Show Kitchen & Wet Utility Kitchen",
+      "Dedicated Wine & Art Conditioning Room",
+      "4 Reserved Basement Parking Bays",
+      "24/7 Concierge & Three-Tier Access Control",
+      "Private Staff Suite with Separate Service Lift"
+    ],
+    "specifications": [
+      { "label": "Super Built-up Area", "value": "6,450 sq. ft." },
+      { "label": "Configuration", "value": "4 Bedrooms + Study + Family Lounge" },
+      { "label": "Orientation", "value": "East–South Corner Panorama" },
+      { "label": "Ceiling Height", "value": "12.5 ft Clear Slab-to-Ceiling" },
+      { "label": "Possession Status", "value": "Ready for Private Inspection (Demo)" },
+      { "label": "Listing Reference", "value": "EP-GGR-001 (Sample)" }
+    ],
+    "locationHighlights": [
+      "5 minutes to Horizon Center & fine dining promenade",
+      "Direct signal-free access to Golf Course Extension Road",
+      "25 minutes to Indira Gandhi International Airport"
+    ],
+    "seoTitle": "The Aurelia Travertine Penthouse — Golf Course Road, Gurugram",
+    "seoDescription": "Explore The Aurelia Travertine Penthouse, a 6,450 sq. ft. 4-bedroom luxury sky residence curated by Rahul Mehta at EstatePersona."
+  },
+  {
+    "id": "prop-02",
+    "slug": "villa-veranda-courtyard-retreat",
+    "title": "Villa Veranda Courtyard Retreat",
+    "category": "Coastal & Leisure",
+    "status": "Available for Private Viewing",
+    "location": "Assagao, North Goa",
+    "price": 128000000,
+    "priceLabel": "₹12.80 Cr (Indicative Demo)",
+    "area": "5,200 sq. ft. on 850 sq. m. Plot",
+    "areaSqFt": 5200,
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "propertyType": "Villa",
+    "featured": true,
+    "demoLabel": "Sample Concept Listing",
+    "aspectRatio": "landscape",
+    "images": [
+      {
+        "src": "/images/properties/veranda-villa.jpg",
+        "alt": "Villa Veranda contemporary limestone courtyard villa with teak louvers and lap pool"
+      },
+      {
+        "src": "/images/architecture/hero-atelier.jpg",
+        "alt": "Arched concrete colonnade and tranquil reflecting pool framed by olive trees"
+      },
+      {
+        "src": "/images/sold/colonnade-estate.jpg",
+        "alt": "Sunlit sandstone garden pavilion and courtyard walk"
+      }
+    ],
+    "shortDescription": "A contemporary tropical limestone villa defined by operable Burma teak louvers, a 16-meter lap pool, and deep shaded verandas.",
+    "description": [
+      "Tucked down a quiet tree-lined lane in Assagao, Villa Veranda marries Goan indoor-outdoor ease with disciplined minimalist architecture.",
+      "Warm hand-dressed limestone walls and operable timber screens filter the coastal sun throughout the day, opening seamlessly onto a dark-stone lap pool and native tropical courtyard.",
+      "Ideal as a private family retreat or a long-term lifestyle asset, presented here as a fictional concept listing demonstrating EstatePersona's leisure-estate curation."
+    ],
+    "amenities": [
+      "16-Meter Heated Stone Lap Pool",
+      "Operable Teak Sun Louvers",
+      "Outdoor Dining Pavilion & Bar",
+      "Rainwater Harvesting & Solar Backup",
+      "Mature Tropical Courtyard Landscaping",
+      "Separate Caretaker & Guest Pavilion"
+    ],
+    "specifications": [
+      { "label": "Plot Area", "value": "850 sq. meters" },
+      { "label": "Built-up Area", "value": "5,200 sq. ft." },
+      { "label": "Configuration", "value": "4 En-Suite Bedrooms + Media Den" },
+      { "label": "Architecture Style", "value": "Tropical Contemporary Limestone" },
+      { "label": "Furnishing", "value": "Bespoke Custom Furniture Included (Demo)" },
+      { "label": "Listing Reference", "value": "EP-GOA-002 (Sample)" }
+    ],
+    "locationHighlights": [
+      "8 minutes to Vagator & Anjuna coastline",
+      "Quiet residential lane surrounded by heritage canopies",
+      "40 minutes to Manohar International Airport (Mopa)"
+    ],
+    "seoTitle": "Villa Veranda Courtyard Retreat — Assagao, North Goa",
+    "seoDescription": "A 4-bedroom contemporary limestone courtyard villa with private lap pool in Assagao, North Goa, curated by EstatePersona."
+  },
+  {
+    "id": "prop-03",
+    "slug": "the-solstice-sculptural-duplex",
+    "title": "The Solstice Sculptural Duplex",
+    "category": "Architectural Home",
+    "status": "Private Mandate",
+    "location": "Jor Bagh, South Delhi",
+    "price": 240000000,
+    "priceLabel": "₹24.00 Cr (Indicative Demo)",
+    "area": "4,900 sq. ft.",
+    "areaSqFt": 4900,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "propertyType": "Duplex",
+    "featured": true,
+    "demoLabel": "Sample Concept Listing",
+    "aspectRatio": "portrait",
+    "images": [
+      {
+        "src": "/images/properties/solstice-duplex.jpg",
+        "alt": "The Solstice double-height duplex with sculptural curved plaster staircase and oak flooring"
+      },
+      {
+        "src": "/images/properties/aurelia-penthouse.jpg",
+        "alt": "Minimalist formal living room bathed in afternoon sunlight"
+      },
+      {
+        "src": "/images/architecture/hero-atelier.jpg",
+        "alt": "Quiet travertine garden court and architectural arches"
+      }
+    ],
+    "shortDescription": "A double-height Lutyens-adjacent duplex anchored by a hand-plastered sculptural spiral staircase and gallery-grade natural daylight.",
+    "description": [
+      "Positioned along a serene avenue in Jor Bagh, The Solstice Sculptural Duplex reimagines South Delhi independent-floor living with museum-like restraint.",
+      "A 22-foot double-height volume welcomes afternoon sun across lime-plastered walls and warm European oak floors, while a bespoke curved staircase acts as the home's quiet centerpiece.",
+      "Every proportion has been curated for collectors, architects, and families who value heritage neighborhood quietude paired with contemporary spatial drama."
+    ],
+    "amenities": [
+      "22-Foot Double-Height Living Volume",
+      "Hand-Troweled Lime Plaster Interiors",
+      "Private Landscaped Rear Lawn",
+      "Dedicated Stilt Parking for 3 Vehicles",
+      "Acoustic Double-Glazed Steel Fenestration",
+      "Private Elevator Access to Both Levels"
+    ],
+    "specifications": [
+      { "label": "Carpet & Terrace Area", "value": "4,900 sq. ft." },
+      { "label": "Configuration", "value": "4 Bedrooms + Art Gallery Foyer" },
+      { "label": "Levels", "value": "Ground & Basement Triplex-Feel Layout" },
+      { "label": "Park Proximity", "value": "200m to Lodhi Gardens" },
+      { "label": "Ownership Type", "value": "Freehold Independent Floor (Demo)" },
+      { "label": "Listing Reference", "value": "EP-DEL-003 (Sample)" }
+    ],
+    "locationHighlights": [
+      "Walking distance to Lodhi Gardens & Khan Market",
+      "Tree-lined diplomatic neighborhood with low traffic",
+      "15 minutes to Connaught Place & central business districts"
+    ],
+    "seoTitle": "The Solstice Sculptural Duplex — Jor Bagh, South Delhi",
+    "seoDescription": "Discover The Solstice, an architectural 4-bedroom double-height duplex in Jor Bagh, South Delhi, curated by EstatePersona."
+  },
+  {
+    "id": "prop-04",
+    "slug": "fairway-horizon-sky-residence",
+    "title": "Fairway Horizon Sky Residence",
+    "category": "Luxury Residence",
+    "status": "Available for Private Viewing",
+    "location": "DLF Phase V, Gurugram",
+    "price": 215000000,
+    "priceLabel": "₹21.50 Cr (Indicative Demo)",
+    "area": "7,100 sq. ft.",
+    "areaSqFt": 7100,
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "propertyType": "Sky Residence",
+    "featured": true,
+    "demoLabel": "Sample Concept Listing",
+    "aspectRatio": "landscape",
+    "images": [
+      {
+        "src": "/images/properties/fairway-sky-residence.jpg",
+        "alt": "Fairway Horizon expansive twilight sky terrace overlooking championship golf greens"
+      },
+      {
+        "src": "/images/properties/aurelia-penthouse.jpg",
+        "alt": "Sunlit travertine living pavilion with floor-to-ceiling glazing"
+      },
+      {
+        "src": "/images/architecture/twilight-pavilion.jpg",
+        "alt": "Architectural evening glow and tranquil water edge"
+      }
+    ],
+    "shortDescription": "An expansive 7,100 sq. ft. golf-front residence featuring a sunken travertine fire-lounge terrace overlooking uninterrupted championship fairways.",
+    "description": [
+      "Commanding sweeping twilight views over manicured fairways and distant hills, Fairway Horizon is crafted for expansive yet serene indoor-outdoor living.",
+      "Its signature 1,400 sq. ft. travertine terrace incorporates a sunken seating court, shallow reflecting edge, and indirect architectural lighting—turning evenings into a private resort ritual.",
+      "Presented as an illustrative EstatePersona mandate for buyers seeking rare lateral space and unobstructed green vistas."
+    ],
+    "amenities": [
+      "1,400 sq. ft. Sunken Travertine Sky Deck",
+      "Direct Unobstructed Golf Course Views",
+      "Private Temperature-Controlled Plunge Edge",
+      "Automated Lutron Lighting & Climate Scenes",
+      "5 En-Suite Bedrooms with Walk-In Wardrobes",
+      "Private Clubhouse & Wellness Concierge Access"
+    ],
+    "specifications": [
+      { "label": "Super Area", "value": "7,100 sq. ft." },
+      { "label": "Configuration", "value": "5 Bedrooms + Library + Sky Deck" },
+      { "label": "Floor Level", "value": "Upper Horizon Tier" },
+      { "label": "Parking", "value": "4 Dedicated EV-Ready Bays" },
+      { "label": "Condition", "value": "Bespoke Designer Fitted (Demo)" },
+      { "label": "Listing Reference", "value": "EP-GGR-004 (Sample)" }
+    ],
+    "locationHighlights": [
+      "Overlooking championship golf greens in DLF Phase V",
+      "Immediate proximity to international schools & private clubs",
+      "20 minutes to Cyber City & corporate hubs"
+    ],
+    "seoTitle": "Fairway Horizon Sky Residence — DLF Phase V, Gurugram",
+    "seoDescription": "A 7,100 sq. ft. 5-bedroom golf-facing sky residence with sunken travertine terrace in DLF Phase V, Gurugram."
+  },
+  {
+    "id": "prop-05",
+    "slug": "the-archway-courtyard-manor",
+    "title": "The Archway Courtyard Manor",
+    "category": "Private Estate",
+    "status": "By Confidential Enquiry",
+    "location": "Chhatarpur, South Delhi",
+    "price": 320000000,
+    "priceLabel": "₹32.00 Cr (Indicative Demo)",
+    "area": "11,500 sq. ft. on 1.25 Acres",
+    "areaSqFt": 11500,
+    "bedrooms": 6,
+    "bathrooms": 7,
+    "propertyType": "Estate",
+    "featured": false,
+    "demoLabel": "Sample Concept Listing",
+    "aspectRatio": "portrait",
+    "images": [
+      {
+        "src": "/images/properties/courtyard-manor.jpg",
+        "alt": "The Archway Courtyard Manor curved concrete colonnade overlooking a serene reflecting pool"
+      },
+      {
+        "src": "/images/sold/colonnade-estate.jpg",
+        "alt": "Sandstone arched walkway and quiet landscaped garden"
+      }
+    ],
+    "shortDescription": "A 1.25-acre architectural farm estate organized around monumental arched colonnades, mature olive-toned canopies, and a calm central reflecting pool.",
+    "description": [
+      "Set behind discreet stone walls in Chhatarpur's private farm belt, The Archway Courtyard Manor offers a rare sense of permanence and quiet monumentality.",
+      "Single-level pavilions clad in raw travertine wrap around a central reflecting pool, allowing natural cross-ventilation and poetic shadow play from morning until dusk.",
+      "Ideal for multi-generational living and private art display, showcased here as an illustrative EstatePersona private estate offering."
+    ],
+    "amenities": [
+      "1.25 Acres of Private Landscaped Grounds",
+      "Monumental Arched Travertine Colonnades",
+      "Central Mirror Reflecting Pool & Outdoor Lounge",
+      "Separate Guest Wing & Entertainment Pavilion",
+      "Dedicated Security Gatehouse & Staff Quarters",
+      "Organic Orchard & Borewell Water Independence"
+    ],
+    "specifications": [
+      { "label": "Land Parcel", "value": "1.25 Acres (Freehold Demo)" },
+      { "label": "Built-up Area", "value": "11,500 sq. ft." },
+      { "label": "Configuration", "value": "6 Bedrooms + Formal Pavilions" },
+      { "label": "Architecture", "value": "Contemporary Brutalist-Warm Travertine" },
+      { "label": "Privacy Rating", "value": "Walled Cul-de-Sac Approach" },
+      { "label": "Listing Reference", "value": "EP-DEL-005 (Sample)" }
+    ],
+    "locationHighlights": [
+      "15 minutes to Vasant Kunj & South Delhi social hubs",
+      "20 minutes to Gurugram Golf Course Road",
+      "Quiet cul-de-sac surrounded by mature private estates"
+    ],
+    "seoTitle": "The Archway Courtyard Manor — Chhatarpur, South Delhi",
+    "seoDescription": "A 1.25-acre luxury architectural estate with curved colonnades and reflecting pool in Chhatarpur, South Delhi."
+  },
+  {
+    "id": "prop-06",
+    "slug": "cantilever-waterfront-pavilion",
+    "title": "Cantilever Waterfront Pavilion",
+    "category": "Coastal & Leisure",
+    "status": "Available for Private Viewing",
+    "location": "Alibaug, Maharashtra",
+    "price": 162000000,
+    "priceLabel": "₹16.20 Cr (Indicative Demo)",
+    "area": "5,800 sq. ft. on 1,400 sq. m. Plot",
+    "areaSqFt": 5800,
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "propertyType": "Villa",
+    "featured": false,
+    "demoLabel": "Sample Concept Listing",
+    "aspectRatio": "landscape",
+    "images": [
+      {
+        "src": "/images/architecture/twilight-pavilion.jpg",
+        "alt": "Cantilever Waterfront Pavilion glowing softly at twilight above calm water"
+      },
+      {
+        "src": "/images/properties/veranda-villa.jpg",
+        "alt": "Warm timber soffits and shaded coastal deck"
+      }
+    ],
+    "shortDescription": "A dramatic cantilevered concrete-and-timber weekend residence suspended over tranquil coastal waters, reachable via speedboat from South Mumbai.",
+    "description": [
+      "Engineered to hover effortlessly above coastal rock and calm water, the Cantilever Waterfront Pavilion is a study in architectural clarity.",
+      "Warm cedar-toned timber soffits soften the bold concrete geometry, creating an intimate twilight retreat just 20 minutes from Mandwa Jetty.",
+      "Included as an illustrative EstatePersona coastal listing demonstrating curated weekend-home advisory."
+    ],
+    "amenities": [
+      "Cantilevered Glass-Edge Observation Deck",
+      "Private Water-Edge Lawn & Fire Pit",
+      "Architectural Concrete & Cedar Timber Soffits",
+      "Backup Power & Coastal Weather-Sealed Glazing",
+      "Private Boat Transfer Coordination (Mandwa)"
+    ],
+    "specifications": [
+      { "label": "Plot Area", "value": "1,400 sq. meters" },
+      { "label": "Built-up Area", "value": "5,800 sq. ft." },
+      { "label": "Configuration", "value": "4 Water-Facing Suites + Study" },
+      { "label": "Access", "value": "20 mins from Mandwa Ro-Ro & Speedboat Jetty" },
+      { "label": "Listing Reference", "value": "EP-ALB-006 (Sample)" }
+    ],
+    "locationHighlights": [
+      "20 minutes to Mandwa Jetty (60 mins total to Colaba via ferry)",
+      "Uninterrupted sunset water views",
+      "Secluded coastal enclave with low development density"
+    ],
+    "seoTitle": "Cantilever Waterfront Pavilion — Alibaug",
+    "seoDescription": "A bespoke 4-bedroom cantilevered architectural villa in Alibaug, curated by independent real estate advisor Rahul Mehta."
+  }
+]

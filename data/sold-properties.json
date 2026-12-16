@@ -1,0 +1,54 @@
+[
+  {
+    "id": "sold-01",
+    "title": "The Sandstone Colonnade Estate",
+    "location": "Vasant Vihar, South Delhi",
+    "propertyType": "Independent Estate",
+    "category": "Private Mandate",
+    "transactionLabel": "SOLD · Private Buyer Representation",
+    "image": "/images/sold/colonnade-estate.jpg",
+    "completionDate": "Q3 2025 (Demo)",
+    "area": "9,200 sq. ft.",
+    "description": "Discreet off-market acquisition of an arched sandstone residence with a private stone courtyard, concluded within six weeks of mandate.",
+    "demoLabel": "Illustrative Demo Transaction"
+  },
+  {
+    "id": "sold-02",
+    "title": "Meridian Horizon Penthouse",
+    "location": "Golf Course Road, Gurugram",
+    "propertyType": "Penthouse",
+    "category": "Luxury Residence",
+    "transactionLabel": "SOLD · Exclusive Seller Mandate",
+    "image": "/images/sold/meridian-penthouse.jpg",
+    "completionDate": "Q1 2025 (Demo)",
+    "area": "6,800 sq. ft.",
+    "description": "Represented the outgoing family in a confidential divestment to a relocating tech founder without public portal exposure.",
+    "demoLabel": "Illustrative Demo Transaction"
+  },
+  {
+    "id": "sold-03",
+    "title": "Cedar Courtyard Villa",
+    "location": "Assagao, North Goa",
+    "propertyType": "Villa",
+    "category": "Coastal & Leisure",
+    "transactionLabel": "SOLD · Buyer & Due-Diligence Advisory",
+    "image": "/images/sold/cedar-courtyard-villa.jpg",
+    "completionDate": "Q4 2024 (Demo)",
+    "area": "4,600 sq. ft.",
+    "description": "Curated and negotiated a turnkey tropical courtyard villa for an NRI family seeking a serene winter residence.",
+    "demoLabel": "Illustrative Demo Transaction"
+  },
+  {
+    "id": "sold-04",
+    "title": "The Atelier Staircase Duplex",
+    "location": "Jor Bagh, South Delhi",
+    "propertyType": "Duplex",
+    "category": "Architectural Home",
+    "transactionLabel": "SOLD · Private Placement",
+    "image": "/images/sold/atelier-duplex.jpg",
+    "completionDate": "Q2 2024 (Demo)",
+    "area": "5,100 sq. ft.",
+    "description": "Structured an end-to-end acquisition of an architect-designed double-height duplex facing mature neighborhood greens.",
+    "demoLabel": "Illustrative Demo Transaction"
+  }
+]

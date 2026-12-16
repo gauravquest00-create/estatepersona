@@ -1,0 +1,184 @@
+.ep-prop-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 2rem;
+}
+
+.ep-prop-card__media-link {
+  display: block;
+}
+
+.ep-prop-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--border-light-strong);
+  background-color: var(--color-beige);
+}
+
+.ep-prop-card--wide .ep-prop-card__media {
+  aspect-ratio: 16 / 10;
+}
+
+.ep-prop-card--tall .ep-prop-card__media {
+  aspect-ratio: 3 / 4;
+  border-radius: 200px 200px 0 0;
+}
+
+.ep-prop-card__img {
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-editorial);
+}
+
+.ep-prop-card:hover .ep-prop-card__img {
+  transform: scale(1.04);
+}
+
+.ep-prop-card__badges {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+/* On arched top-radius cards, anchor badges to the square bottom-left corner so the arch never clips them */
+.ep-prop-card--tall .ep-prop-card__badges {
+  top: auto;
+  bottom: 0.85rem;
+  left: 0.85rem;
+  right: 3.75rem;
+}
+
+.ep-prop-card__badge {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background-color: rgba(23, 21, 17, 0.84);
+  color: var(--color-warm-white);
+  backdrop-filter: blur(6px);
+}
+
+.ep-prop-card__badge--featured {
+  background-color: var(--color-bronze);
+  color: var(--color-charcoal);
+  font-weight: 600;
+}
+
+.ep-prop-card__index {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.85rem;
+  z-index: 2;
+  font-family: var(--font-serif-stack);
+  font-size: 1.25rem;
+  color: var(--color-warm-white);
+  background-color: rgba(23, 21, 17, 0.72);
+  padding: 0.2rem 0.6rem;
+}
+
+.ep-prop-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ep-prop-card__meta-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+}
+
+.ep-prop-card__type {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-bronze-deep);
+}
+
+.ep-prop-card__price {
+  font-family: var(--font-serif-stack);
+  font-size: 1.3rem;
+  color: var(--color-charcoal);
+}
+
+.ep-prop-card__title {
+  font-family: var(--font-serif-stack);
+  font-size: clamp(1.65rem, 2.5vw, 2.25rem);
+  line-height: 1.1;
+  color: var(--color-charcoal);
+}
+
+.ep-prop-card__title a:hover {
+  color: var(--color-bronze-deep);
+}
+
+.ep-prop-card__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.86rem;
+  color: var(--color-charcoal);
+}
+
+.ep-prop-card__desc {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.ep-prop-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.65rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.ep-prop-card__specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.ep-prop-card__specs span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ep-prop-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  transition: color var(--transition-fast);
+}
+
+.ep-prop-card__cta:hover {
+  color: var(--color-bronze-deep);
+}
+
+@media (max-width: 768px) {
+  .ep-prop-card--tall .ep-prop-card__media {
+    aspect-ratio: 4 / 3;
+    border-radius: 120px 120px 0 0;
+  }
+}

@@ -1,0 +1,46 @@
+.ep-breadcrumbs__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ep-breadcrumbs__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.ep-breadcrumbs--light .ep-breadcrumbs__link {
+  color: var(--color-muted);
+  transition: color var(--transition-fast);
+}
+
+.ep-breadcrumbs--light .ep-breadcrumbs__link:hover {
+  color: var(--color-charcoal);
+}
+
+.ep-breadcrumbs--light .ep-breadcrumbs__current {
+  color: var(--color-charcoal);
+  font-weight: 500;
+}
+
+.ep-breadcrumbs--dark .ep-breadcrumbs__link {
+  color: var(--color-muted-on-dark);
+  transition: color var(--transition-fast);
+}
+
+.ep-breadcrumbs--dark .ep-breadcrumbs__link:hover {
+  color: var(--color-warm-white);
+}
+
+.ep-breadcrumbs--dark .ep-breadcrumbs__current {
+  color: var(--color-warm-white);
+}
+
+.ep-breadcrumbs__sep {
+  color: var(--color-bronze);
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "loc-01",
+    "name": "Golf Course Road, Gurugram",
+    "region": "Delhi NCR",
+    "focus": "Ultra-prime sky residences, golf-facing penthouses, and concierge towers."
+  },
+  {
+    "id": "loc-02",
+    "name": "DLF Phase V, Gurugram",
+    "region": "Delhi NCR",
+    "focus": "Low-density gated condominiums overlooking championship fairways."
+  },
+  {
+    "id": "loc-03",
+    "name": "Jor Bagh, South Delhi",
+    "region": "Delhi NCR",
+    "focus": "Freehold architectural duplexes and heritage-adjacent independent floors."
+  },
+  {
+    "id": "loc-04",
+    "name": "Chhatarpur, South Delhi",
+    "region": "Delhi NCR",
+    "focus": "Multi-acre private farm estates and walled contemporary manors."
+  },
+  {
+    "id": "loc-05",
+    "name": "Assagao, North Goa",
+    "region": "Coastal Retreats",
+    "focus": "Bespoke limestone courtyard villas and serene tropical second homes."
+  },
+  {
+    "id": "loc-06",
+    "name": "Alibaug, Maharashtra",
+    "region": "Coastal Retreats",
+    "focus": "Waterfront pavilions and private weekend estates accessible from Mumbai."
+  }
+]

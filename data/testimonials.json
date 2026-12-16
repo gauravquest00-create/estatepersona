@@ -1,0 +1,42 @@
+[
+  {
+    "id": "test-01",
+    "clientName": "Priya Sharma",
+    "clientRole": "Luxury Residence Buyer",
+    "location": "Gurugram",
+    "propertyReference": "Golf Course Road Residence (Sample)",
+    "feedback": "Rahul Mehta's professionalism and market insight helped us find our dream home. A truly exceptional real estate consultant.",
+    "featured": true,
+    "demoLabel": "Sample Testimonial · Illustrative Content"
+  },
+  {
+    "id": "test-02",
+    "clientName": "Vikram & Ananya Kapoor",
+    "clientRole": "Founding Partners · Penthouse Buyers",
+    "location": "DLF Phase 5, Gurugram",
+    "propertyReference": "Sky Residence Acquisition (Sample)",
+    "feedback": "Rahul never pushed a single listing. Over three quiet months, he showed us only four homes—each one genuinely aligned with how our family lives.",
+    "featured": false,
+    "demoLabel": "Sample Testimonial · Illustrative Content"
+  },
+  {
+    "id": "test-03",
+    "clientName": "Dr. Meera Krishnan",
+    "clientRole": "Private Homeowner · Estate Seller",
+    "location": "South Delhi",
+    "propertyReference": "Independent Courtyard Estate (Sample)",
+    "feedback": "Selling a home our family built over twenty years required sensitivity, not loud marketing. Rahul handled every private viewing personally and respected our privacy.",
+    "featured": false,
+    "demoLabel": "Sample Testimonial · Illustrative Content"
+  },
+  {
+    "id": "test-04",
+    "clientName": "Siddharth & Riya Malhotra",
+    "clientRole": "NRI Buyers · Coastal Villa Acquisition",
+    "location": "Singapore / North Goa",
+    "propertyReference": "Courtyard Villa, Assagao (Sample)",
+    "feedback": "Buying a home from abroad felt daunting until we worked with Rahul. His unhurried walkthroughs and honest critique made the entire journey effortless.",
+    "featured": false,
+    "demoLabel": "Sample Testimonial · Illustrative Content"
+  }
+]

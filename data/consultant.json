@@ -1,0 +1,117 @@
+{
+  "name": "Rahul Mehta",
+  "firstName": "Rahul",
+  "designation": "Independent Real Estate Consultant",
+  "subDesignation": "Private Residential & Luxury Estate Advisor",
+  "demoLabel": "Illustrative Concept Profile",
+  "portrait": "/images/consultant/rahul-mehta.jpg",
+  "portraitAlt": "Rahul Mehta, Independent Real Estate Consultant in a sunlit travertine gallery",
+  "shortIntroduction": "I work independently with a select circle of families, founders, and private investors to acquire and divest architecturally distinguished residences across NCR and coastal retreats.",
+  "heroCardQuote": "Every residence carries a quiet architecture of life—my role is to protect your clarity at every step.",
+  "experienceYears": "12+ Years (Illustrative)",
+  "biography": [
+    "My practice was built on a deliberate refusal to operate like a high-volume brokerage. Over the past decade of illustrative advisory experience, I have chosen to represent a focused number of private clients at any given time—allowing every acquisition, valuation, and discreet sale to receive personal attention from first conversation to final handover.",
+    "Whether guiding a family toward a sun-drenched penthouse overlooking the Aravalli greens or advising a homeowner on the private divestment of a multi-generational estate, I prioritize architectural merit, transparent due diligence, and long-term neighborhood resilience over transaction speed.",
+    "EstatePersona reflects how I believe real estate advisory should feel: unhurried, deeply researched, fiercely confidential, and anchored in one accountable human relationship."
+  ],
+  "philosophy": {
+    "headline": "Advisory built on discretion, architectural judgment, and unhurried counsel.",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Single-Point Accountability",
+        "description": "You never get handed off to junior associates. Every viewing, negotiation, and title review coordination is led personally."
+      },
+      {
+        "number": "02",
+        "title": "Curated Over Crowded",
+        "description": "Rather than overwhelming you with fifty portal listings, I shortlist three to five residences that genuinely match your light, layout, and capital goals."
+      },
+      {
+        "number": "03",
+        "title": "Private & Off-Market Access",
+        "description": "Many premier homes change hands quietly. Deep owner relationships unlock residences that never appear on public listing portals."
+      },
+      {
+        "number": "04",
+        "title": "Honest Risk Assessment",
+        "description": "I advise you when to walk away just as readily as when to commit—evaluating floor-plate efficiency, micro-market liquidity, and structural upkeep."
+      }
+    ]
+  },
+  "experienceTimeline": [
+    {
+      "period": "2020 – Present",
+      "role": "Founder & Independent Real Estate Consultant",
+      "focus": "Private residential acquisitions, off-market luxury mandates, and bespoke seller representation across Gurugram, South Delhi, and Alibaug. (Illustrative Demo Timeline)"
+    },
+    {
+      "period": "2016 – 2020",
+      "role": "Senior Private Client Advisor",
+      "focus": "Led ultra-prime residential advisory for family offices and relocating executives, structuring bespoke penthouse and farmhouse transactions. (Illustrative Demo Timeline)"
+    },
+    {
+      "period": "2014 – 2016",
+      "role": "Residential Market Analyst & Valuation Specialist",
+      "focus": "Built micro-market pricing models, architectural benchmarking frameworks, and legal due-diligence checklists for luxury developments. (Illustrative Demo Timeline)"
+    }
+  ],
+  "specializations": [
+    {
+      "id": "spec-1",
+      "title": "Luxury Penthouses & Sky Residences",
+      "description": "Private-elevator penthouses, golf-course facing towers, and low-density architectural residences."
+    },
+    {
+      "id": "spec-2",
+      "title": "Independent Villas & Farm Estates",
+      "description": "Bespoke courtyard villas, gated enclave homes, and serene weekend sanctuaries in Goa and Alibaug."
+    },
+    {
+      "id": "spec-3",
+      "title": "Discreet Seller Representation",
+      "description": "Architectural storytelling, private buyer qualification, and confidential divestment for high-value homeowners."
+    },
+    {
+      "id": "spec-4",
+      "title": "NRI & Relocation Advisory",
+      "description": "End-to-end virtual walkthroughs, vetted legal/tax coordination referrals, and seamless settlement support."
+    }
+  ],
+  "serviceLocations": [
+    "Golf Course Road, Gurugram",
+    "DLF Phase I–V, Gurugram",
+    "Vasant Vihar & Jor Bagh, South Delhi",
+    "Chhatarpur & Mehrauli Estates",
+    "Assagao & Parra, North Goa",
+    "Alibaug Coastal Enclave"
+  ],
+  "credentials": [
+    {
+      "title": "Sample State RERA Registration Format",
+      "issuer": "Illustrative Placeholder — Replace with Verified Registration Number",
+      "year": "Demo Entry"
+    },
+    {
+      "title": "Luxury Residential Valuation & Advisory Practice",
+      "issuer": "Illustrative Credential — Concept Portfolio Data",
+      "year": "Demo Entry"
+    },
+    {
+      "title": "Private Client Negotiation & Due-Diligence Protocol",
+      "issuer": "Illustrative Credential — Concept Portfolio Data",
+      "year": "Demo Entry"
+    }
+  ],
+  "contact": {
+    "phone": "+91 9711772582",
+    "email": "gauravestate87@gmail.com",
+    "whatsapp": "918130839987",
+    "studioAddress": "Suite 402, The Atelier Pavilion, Golf Course Road, Gurugram (Demo Address)"
+  },
+  "socialProfiles": [
+    { "platform": "Instagram", "url": "" },
+    { "platform": "LinkedIn", "url": "" },
+    { "platform": "YouTube", "url": "" }
+  ]
+}

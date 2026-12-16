@@ -1,0 +1,126 @@
+{
+  "sectionEyebrow": "BROKER COVERAGE & PORTFOLIO SCOPE",
+  "sectionTitle": "Locations, Property Types & Builder Mandates",
+  "sectionSubtitle": "Focused hyper-local representation across prime residential corridors, curated property typologies, and select developer ecosystems.",
+  "demoLabel": "Customizable via data/broker-expertise.json · Sample Demo Data",
+  "primaryLocations": [
+    {
+      "id": "loc-ggr-gcr",
+      "name": "Golf Course Road",
+      "city": "Gurugram",
+      "specialty": "Ultra-luxury condominiums & penthouses"
+    },
+    {
+      "id": "loc-ggr-dlf5",
+      "name": "DLF Phase I – V",
+      "city": "Gurugram",
+      "specialty": "Gated golf-facing towers & builder floors"
+    },
+    {
+      "id": "loc-ggr-ext",
+      "name": "Golf Course Extension & SPR",
+      "city": "Gurugram",
+      "specialty": "New-launch luxury residences & high-rises"
+    },
+    {
+      "id": "loc-del-south",
+      "name": "Jor Bagh & Vasant Vihar",
+      "city": "South Delhi",
+      "specialty": "Freehold independent floors & bungalows"
+    },
+    {
+      "id": "loc-del-farm",
+      "name": "Chhatarpur & Mehrauli",
+      "city": "South Delhi",
+      "specialty": "Walled farm estates & private manors"
+    },
+    {
+      "id": "loc-goa-alibaug",
+      "name": "Assagao & Alibaug",
+      "city": "Goa / Maharashtra",
+      "specialty": "Coastal courtyard villas & holiday homes"
+    }
+  ],
+  "propertyTypesDealt": [
+    {
+      "id": "type-penthouse",
+      "name": "Luxury Penthouses & Sky Villas",
+      "tag": "Primary Specialty",
+      "description": "Private-lift residences, duplex penthouses, and panoramic golf-facing decks."
+    },
+    {
+      "id": "type-villa",
+      "name": "Independent Villas & Bungalows",
+      "tag": "Freehold",
+      "description": "Low-density gated villas, courtyard homes, and heritage-adjacent plots."
+    },
+    {
+      "id": "type-apartments",
+      "name": "Ultra-Luxury Apartments (3–5 BHK)",
+      "tag": "Ready & Under-Construction",
+      "description": "Curated inventory in marquee high-rise communities with private clubhouses."
+    },
+    {
+      "id": "type-floors",
+      "name": "Independent Builder Floors",
+      "tag": "South Delhi & DLF",
+      "description": "Newly constructed stilt-plus-four freehold luxury floors with private elevators."
+    },
+    {
+      "id": "type-estates",
+      "name": "Farmhouses & Coastal Retreats",
+      "tag": "Lifestyle Assets",
+      "description": "Multi-acre NCR farm estates and turnkey holiday villas in North Goa and Alibaug."
+    },
+    {
+      "id": "type-plots",
+      "name": "Residential Plots & Land Advisory",
+      "tag": "Investment",
+      "description": "Clear-title residential plots in prime sectors for bespoke self-development."
+    }
+  ],
+  "builderProjects": [
+    {
+      "id": "bld-dlf",
+      "builderName": "DLF Luxury",
+      "segment": "Ultra-Prime Residences",
+      "microMarket": "DLF Phase V & Golf Course Road",
+      "notableProjects": ["The Camellias", "The Magnolias", "The Aralias", "The Crest", "The Dahlias"]
+    },
+    {
+      "id": "bld-emaar",
+      "builderName": "Emaar India",
+      "segment": "Luxury High-Rise & Villas",
+      "microMarket": "Golf Course Extension & Sector 65",
+      "notableProjects": ["Emaar Marbella Villas", "Urban Ascent", "DigiHomes", "Emerald Hills"]
+    },
+    {
+      "id": "bld-m3m",
+      "builderName": "M3M India",
+      "segment": "Golf-Course & Sky Residences",
+      "microMarket": "Golf Course Ext. & Dwarka Exp.",
+      "notableProjects": ["M3M Golfestate", "Trump Towers NCR", "M3M Altitude", "M3M Mansion"]
+    },
+    {
+      "id": "bld-godrej",
+      "builderName": "Godrej Properties",
+      "segment": "Modern Luxury Communities",
+      "microMarket": "Golf Course Ext. & New Gurugram",
+      "notableProjects": ["Godrej Aristocrat", "Godrej Zenith", "Godrej Meridien"]
+    },
+    {
+      "id": "bld-sobha",
+      "builderName": "Sobha Limited",
+      "segment": "Architectural Villas & Towers",
+      "microMarket": "Dwarka Expressway & Sector 108",
+      "notableProjects": ["Sobha International City", "Sobha City", "Sobha Altus"]
+    },
+    {
+      "id": "bld-boutique",
+      "builderName": "Boutique South Delhi & Goa Developers",
+      "segment": "Bespoke Floors & Coastal Villas",
+      "microMarket": "South Delhi, Assagao & Alibaug",
+      "notableProjects": ["Private Freehold Floors", "Isprava-Style Retreats (Sample)", "Custom Architect Villas"]
+    }
+  ]
+}

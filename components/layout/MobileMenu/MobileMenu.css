@@ -1,0 +1,99 @@
+.ep-mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.ep-mobile-menu__inner {
+  min-height: 100%;
+  padding: calc(var(--header-height) + 2rem) var(--gutter) 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.ep-mobile-menu__list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-dark);
+}
+
+.ep-mobile-menu__link {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--border-dark);
+  font-family: var(--font-serif-stack);
+  font-size: clamp(1.9rem, 7vw, 2.75rem);
+  color: var(--color-warm-white);
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+.ep-mobile-menu__link:hover,
+.ep-mobile-menu__link--active {
+  color: var(--color-bronze);
+  padding-left: 0.5rem;
+}
+
+.ep-mobile-menu__index {
+  font-family: var(--font-sans-stack);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--color-bronze);
+}
+
+.ep-mobile-menu__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ep-mobile-menu__actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+.ep-mobile-menu__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem 1.5rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+}
+
+.ep-mobile-menu__btn--primary {
+  background-color: var(--color-bronze);
+  color: var(--color-charcoal);
+}
+
+.ep-mobile-menu__btn--outline {
+  border-color: var(--border-dark-strong);
+  color: var(--color-warm-white);
+}
+
+.ep-mobile-menu__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--color-muted-on-dark);
+  font-size: 0.85rem;
+}
+
+.ep-mobile-menu__contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-warm-white);
+}

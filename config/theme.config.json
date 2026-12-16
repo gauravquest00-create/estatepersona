@@ -1,0 +1,31 @@
+{
+  "palette": {
+    "ivory": "#EFE6DA",
+    "charcoal": "#14120E",
+    "beige": "#DFD1BE",
+    "bronze": "#C4A47C",
+    "warmWhite": "#F7F1E8",
+    "mutedText": "#6F6559",
+    "charcoalSoft": "#1F1C17",
+    "borderLight": "rgba(20, 18, 14, 0.14)",
+    "borderDark": "rgba(239, 230, 218, 0.16)"
+  },
+  "typography": {
+    "serifFamily": "Cormorant Garamond",
+    "sansFamily": "Plus Jakarta Sans",
+    "displayTracking": "-0.02em",
+    "labelTracking": "0.18em"
+  },
+  "layout": {
+    "containerMax": "1380px",
+    "containerNarrow": "1040px",
+    "sectionSpaceLg": "clamp(4.5rem, 8vw, 8.5rem)",
+    "sectionSpaceMd": "clamp(3rem, 5.5vw, 5.5rem)",
+    "borderWidth": "1px"
+  },
+  "animation": {
+    "enabled": true,
+    "duration": 0.75,
+    "ease": [0.22, 1, 0.36, 1]
+  }
+}

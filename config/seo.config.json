@@ -1,0 +1,20 @@
+{
+  "defaultTitle": "EstatePersona — Independent Luxury Real Estate Consultant",
+  "titleTemplate": "%s | EstatePersona",
+  "description": "More Than Properties. A Trusted Partner in Your Real Estate Journey. Bespoke residential advisory, curated luxury properties, and private client representation.",
+  "websiteUrl": "https://estatepersona.gauravwebtech.com",
+  "ogImage": "/images/architecture/hero-atelier.jpg",
+  "twitterHandle": "@estatepersona",
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "keywords": [
+    "independent real estate consultant",
+    "luxury real estate advisor",
+    "private property advisory",
+    "curated luxury residences",
+    "bespoke real estate representation",
+    "EstatePersona"
+  ]
+}

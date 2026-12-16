@@ -1,0 +1,205 @@
+.ep-appt-form {
+  background-color: var(--color-warm-white);
+  border: 1px solid var(--border-light-strong);
+  border-radius: 0 28px 0 28px;
+  padding: clamp(1.5rem, 3.6vw, 2.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.85rem;
+}
+
+.ep-appt-form__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.ep-appt-form__title {
+  font-family: var(--font-serif-stack);
+  font-size: clamp(1.85rem, 3vw, 2.55rem);
+  color: var(--color-charcoal);
+}
+
+.ep-appt-form__note {
+  font-size: 0.85rem;
+  line-height: 1.62;
+  color: var(--color-muted);
+}
+
+.ep-appt-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+}
+
+.ep-appt-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.ep-appt-form__field--full {
+  grid-column: 1 / -1;
+}
+
+.ep-appt-form__field label,
+.ep-appt-form__fieldset legend {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-bronze-deep);
+}
+
+.ep-appt-form__fieldset {
+  border: none;
+  padding: 0;
+}
+
+.ep-appt-form__fieldset legend {
+  margin-bottom: 0.55rem;
+}
+
+.ep-appt-form__field input[type='text'],
+.ep-appt-form__field input[type='email'],
+.ep-appt-form__field input[type='tel'],
+.ep-appt-form__field select,
+.ep-appt-form__field textarea {
+  width: 100%;
+  padding: 0.78rem 0.9rem;
+  background-color: var(--color-ivory);
+  border: 1px solid var(--border-light-strong);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--color-charcoal);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.ep-appt-form__field input:focus,
+.ep-appt-form__field select:focus,
+.ep-appt-form__field textarea:focus {
+  border-color: var(--color-bronze);
+  background-color: var(--color-warm-white);
+  outline: none;
+}
+
+.ep-appt-form__field textarea {
+  resize: vertical;
+  min-height: 112px;
+}
+
+.ep-appt-form__radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ep-appt-form__radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-light-strong);
+  background-color: var(--color-ivory);
+  font-size: 0.8rem !important;
+  letter-spacing: 0.05em !important;
+  text-transform: none !important;
+  color: var(--color-charcoal) !important;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.ep-appt-form__radio--active {
+  background-color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+  color: var(--color-warm-white) !important;
+}
+
+.ep-appt-form__radio input {
+  accent-color: var(--color-bronze);
+}
+
+.ep-appt-form__error {
+  font-size: 0.76rem;
+  color: #8f2d24;
+}
+
+.ep-appt-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  padding-top: 0.35rem;
+}
+
+.ep-appt-form__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.92rem 1.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.ep-appt-form__submit--primary {
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  border-color: var(--color-charcoal);
+}
+
+.ep-appt-form__submit--primary:hover {
+  background-color: var(--color-bronze);
+  border-color: var(--color-bronze);
+  color: var(--color-charcoal);
+  transform: translateY(-1px);
+}
+
+.ep-appt-form__submit--outline {
+  background-color: transparent;
+  color: var(--color-charcoal);
+  border-color: var(--border-light-strong);
+}
+
+.ep-appt-form__submit--outline:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  transform: translateY(-1px);
+}
+
+.ep-appt-form__handoff {
+  padding: 1rem 1.25rem;
+  background-color: var(--color-ivory);
+  border-left: 3px solid var(--color-bronze);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.86rem;
+  color: var(--color-charcoal);
+  line-height: 1.6;
+}
+
+.ep-appt-form__handoff a {
+  color: var(--color-bronze-deep);
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .ep-appt-form {
+    border-radius: 0 20px 0 20px;
+    padding: 1.25rem;
+  }
+  .ep-appt-form__grid {
+    grid-template-columns: 1fr;
+  }
+  .ep-appt-form__submit {
+    width: 100%;
+  }
+}

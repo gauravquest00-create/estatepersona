@@ -1,0 +1,48 @@
+.ep-container {
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(0.75rem, 2vw, 2rem);
+  padding-right: clamp(0.75rem, 2vw, 2rem);
+}
+
+.ep-container--default {
+  max-width: var(--container-max);
+}
+
+.ep-container--narrow {
+  max-width: var(--container-narrow);
+}
+
+.ep-container--wide {
+  max-width: 90%;
+}
+
+/* Header & Footer stay full-width edge-to-edge while main content stays 90% */
+.ep-header .ep-container,
+.ep-footer .ep-container {
+  width: 100%;
+  max-width: var(--container-max);
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+@media (max-width: 640px) {
+  .ep-container,
+  .ep-container--wide {
+    width: 97%;
+    max-width: 97%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .ep-header .ep-container,
+  .ep-footer .ep-container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ach-01",
+    "value": "500+",
+    "label": "Happy Clients",
+    "description": "Families and private investors advised with personal accountability.",
+    "demoLabel": "Illustrative Demo Figure"
+  },
+  {
+    "id": "ach-02",
+    "value": "200+",
+    "label": "Properties Sold",
+    "description": "Curated residential acquisitions and discreet private divestments.",
+    "demoLabel": "Illustrative Demo Figure"
+  },
+  {
+    "id": "ach-03",
+    "value": "10+",
+    "label": "Years Experience",
+    "description": "Dedicated independent luxury real estate advisory.",
+    "demoLabel": "Illustrative Demo Figure"
+  },
+  {
+    "id": "ach-04",
+    "value": "98%",
+    "label": "Client Satisfaction",
+    "description": "Long-term relationships built through transparency and referrals.",
+    "demoLabel": "Illustrative Demo Figure"
+  }
+]

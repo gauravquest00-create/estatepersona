@@ -1,0 +1,196 @@
+/* ==========================================================================
+   EstatePersona — Global Styles & Design Tokens ("The Property Atelier")
+   Strictly Plain CSS — No Tailwind, No CSS Modules
+   ========================================================================== */
+
+:root {
+  --color-ivory: #EFE6DA;
+  --color-charcoal: #14120E;
+  --color-charcoal-soft: #1F1C17;
+  --color-beige: #DFD1BE;
+  --color-bronze: #C4A47C;
+  --color-bronze-deep: #9A7B54;
+  --color-warm-white: #F7F1E8;
+  --color-muted: #6F6559;
+  --color-muted-on-dark: #B9AEA0;
+
+  --border-light: rgba(20, 18, 14, 0.14);
+  --border-light-strong: rgba(20, 18, 14, 0.28);
+  --border-dark: rgba(239, 230, 218, 0.15);
+  --border-dark-strong: rgba(239, 230, 218, 0.32);
+
+  --font-serif-stack: var(--font-serif), 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans-stack: var(--font-sans), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --container-max: 1380px;
+  --container-narrow: 1040px;
+  --gutter: clamp(1rem, 3vw, 2.75rem);
+  --section-space-lg: clamp(3rem, 5vw, 5rem);
+  --section-space-md: clamp(2.25rem, 4vw, 3.5rem);
+  --header-height: 72px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.25s var(--ease-editorial);
+  --transition-med: 0.45s var(--ease-editorial);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 14.5px;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans-stack);
+  font-size: 1rem;
+  line-height: 1.62;
+  color: var(--color-charcoal);
+  background-color: var(--color-ivory);
+  overflow-x: clip;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-serif {
+  font-family: var(--font-serif-stack);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.editorial-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-sans-stack);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-bronze-deep);
+}
+
+.editorial-label::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 1px;
+  background-color: var(--color-bronze);
+}
+
+.demo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-sans-stack);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-light-strong);
+  color: var(--color-muted);
+  background: rgba(247, 241, 232, 0.72);
+}
+
+.demo-tag--dark {
+  border-color: var(--border-dark-strong);
+  color: var(--color-muted-on-dark);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-bronze);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  background: var(--color-charcoal);
+  color: var(--color-warm-white);
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  z-index: 1000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (max-width: 640px) {
+  main {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

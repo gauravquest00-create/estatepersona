@@ -1,0 +1,209 @@
+.ep-footer {
+  background-color: #0e0d0a;
+  color: var(--color-warm-white);
+  padding: clamp(3rem, 5vw, 4.25rem) 0 2rem;
+  border-top: 1px solid var(--border-dark);
+}
+
+.ep-footer__center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.4rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.ep-footer__monogram-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.ep-footer__monogram {
+  font-family: var(--font-serif-stack);
+  font-size: 2.75rem;
+  letter-spacing: -0.14em;
+  line-height: 1;
+  color: var(--color-bronze);
+  padding-right: 0.2rem;
+}
+
+.ep-footer__wordmark {
+  font-family: var(--font-serif-stack);
+  font-size: 1.85rem;
+  letter-spacing: 0.03em;
+  color: var(--color-warm-white);
+}
+
+.ep-footer__slogan {
+  font-size: 0.82rem;
+  color: var(--color-muted-on-dark);
+  letter-spacing: 0.06em;
+}
+
+.ep-footer__socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.ep-footer__social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-dark-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ivory);
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.ep-footer__social-btn:hover {
+  background-color: var(--color-bronze);
+  border-color: var(--color-bronze);
+  color: var(--color-charcoal);
+}
+
+.ep-footer__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.75rem;
+}
+
+.ep-footer__link {
+  font-size: 0.82rem;
+  color: var(--color-beige);
+  opacity: 0.85;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.ep-footer__link:hover {
+  color: var(--color-bronze);
+  opacity: 1;
+}
+
+.ep-footer__demo-note {
+  max-width: 44rem;
+  font-size: 0.74rem;
+  color: var(--color-muted-on-dark);
+  opacity: 0.78;
+  line-height: 1.55;
+}
+
+.ep-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  font-size: 0.78rem;
+  color: var(--color-muted-on-dark);
+}
+
+.ep-footer__credit {
+  color: var(--color-bronze);
+  transition: color var(--transition-fast);
+}
+
+.ep-footer__credit:hover {
+  color: var(--color-warm-white);
+}
+
+.ep-footer__legal-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ep-footer__legal-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--color-muted-on-dark);
+  font-size: 0.78rem;
+  transition: color var(--transition-fast);
+}
+
+.ep-footer__legal-btn:hover {
+  color: var(--color-warm-white);
+}
+
+.ep-footer__sep {
+  color: var(--border-dark-strong);
+}
+
+/* Legal Modal */
+.ep-legal-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background-color: rgba(20, 18, 14, 0.78);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.ep-legal-modal__panel {
+  width: 100%;
+  max-width: 36rem;
+  background-color: var(--color-warm-white);
+  color: var(--color-charcoal);
+  border: 1px solid var(--border-light-strong);
+  border-radius: 14px;
+  padding: 2rem;
+}
+
+.ep-legal-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.ep-legal-modal__title {
+  font-family: var(--font-serif-stack);
+  font-size: 1.85rem;
+}
+
+.ep-legal-modal__close {
+  background: transparent;
+  border: 1px solid var(--border-light);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-charcoal);
+}
+
+.ep-legal-modal__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  font-size: 0.92rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .ep-footer__bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

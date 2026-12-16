@@ -1,0 +1,198 @@
+.ep-sold-home {
+  padding: clamp(1rem, 2.5vw, 2rem) 0 clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
+.ep-sold-home__band {
+  position: relative;
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  border-radius: 16px 16px 16px clamp(36px, 5vw, 72px);
+  padding: clamp(2rem, 4vw, 3.25rem) clamp(1.25rem, 3.5vw, 3rem);
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: clamp(1.75rem, 3.5vw, 3rem);
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(20, 18, 14, 0.15);
+}
+
+.ep-sold-home__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+  z-index: 2;
+}
+
+.ep-sold-home__eyebrow {
+  color: var(--color-bronze);
+}
+
+.ep-sold-home__heading {
+  font-family: var(--font-serif-stack);
+  font-size: clamp(1.85rem, 2.9vw, 2.6rem);
+  color: var(--color-warm-white);
+  line-height: 1.06;
+}
+
+.ep-sold-home__subtitle {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-muted-on-dark);
+  max-width: 22rem;
+}
+
+.ep-sold-home__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.35rem;
+  padding: 0.42rem 0.48rem 0.42rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-dark-strong);
+  color: var(--color-warm-white);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.ep-sold-home__cta:hover {
+  background-color: var(--color-bronze);
+  border-color: var(--color-bronze);
+  color: var(--color-charcoal);
+}
+
+.ep-sold-home__cta-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--border-dark-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ep-sold-home__gallery {
+  position: relative;
+  padding: 1.25rem 0 1.75rem;
+}
+
+.ep-sold-home__sold-ribbon {
+  position: absolute;
+  top: 0.25rem;
+  right: 16%;
+  z-index: 6;
+  background-color: var(--color-bronze);
+  color: var(--color-charcoal);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  padding: 0.4rem 1.05rem;
+  border-radius: 6px;
+  transform: rotate(6deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.ep-sold-home__slanted-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+  padding: 0 0.75rem;
+}
+
+.ep-sold-home__slice {
+  position: relative;
+  height: clamp(195px, 20vw, 250px);
+  transform: skewX(-10deg);
+  overflow: hidden;
+  border: 1px solid rgba(239, 230, 218, 0.16);
+  border-radius: 6px;
+  background-color: var(--color-charcoal-soft);
+}
+
+.ep-sold-home__slice-inner {
+  position: absolute;
+  inset: -6% -18%;
+  transform: skewX(10deg);
+}
+
+.ep-sold-home__slice-img {
+  object-fit: cover;
+  transition: transform 0.75s var(--ease-editorial);
+}
+
+.ep-sold-home__slice:hover .ep-sold-home__slice-img {
+  transform: scale(1.07);
+}
+
+.ep-sold-home__note-card {
+  position: absolute;
+  right: 1rem;
+  bottom: 0;
+  z-index: 6;
+  background: rgba(20, 18, 14, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(196, 164, 124, 0.38);
+  border-radius: 10px;
+  padding: 0.8rem 1.1rem;
+  max-width: 14rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ep-sold-home__note-card p {
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--color-warm-white);
+}
+
+.ep-sold-home__note-arrow {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-bronze);
+}
+
+.ep-sold-home__note-line {
+  flex: 1;
+  height: 1px;
+  background-color: rgba(196, 164, 124, 0.45);
+}
+
+@media (max-width: 1080px) {
+  .ep-sold-home__band {
+    grid-template-columns: 1fr;
+  }
+  .ep-sold-home__slanted-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 0.35rem;
+  }
+  .ep-sold-home__slice {
+    transform: skewX(-5deg);
+    height: 190px;
+  }
+  .ep-sold-home__slice-inner {
+    transform: skewX(5deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .ep-sold-home {
+    padding: 1.5rem 0;
+  }
+  .ep-sold-home__band {
+    border-radius: 0;
+    padding: 2rem 1rem;
+  }
+  .ep-sold-home__gallery {
+    padding: 0.75rem 0 0;
+  }
+  .ep-sold-home__note-card {
+    position: relative;
+    right: auto;
+    margin-top: 1rem;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,303 @@
+.ep-contact-page {
+  background-color: var(--color-ivory);
+}
+
+.ep-contact-page__hero {
+  padding-top: calc(var(--header-height) + clamp(2.25rem, 4.5vw, 3.5rem));
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--border-light-strong);
+}
+
+.ep-contact-page__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.75rem 3.5rem;
+  align-items: end;
+  margin-top: 1.65rem;
+}
+
+.ep-contact-page__title {
+  font-family: var(--font-serif-stack);
+  font-size: clamp(2.65rem, 5.4vw, 4.65rem);
+  line-height: 0.96;
+  color: var(--color-charcoal);
+  margin-top: 0.65rem;
+}
+
+.ep-contact-page__title em {
+  font-style: italic;
+  color: var(--color-bronze-deep);
+}
+
+.ep-contact-page__subtitle-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.ep-contact-page__subtitle {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+}
+
+.ep-contact-page__desk-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-light-strong);
+  background-color: var(--color-warm-white);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+}
+
+.ep-contact-page__desk-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-bronze);
+}
+
+.ep-contact-page__body {
+  padding: clamp(2.25rem, 4.5vw, 3.75rem) 0 var(--section-space-lg);
+}
+
+.ep-contact-page__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  gap: clamp(1.75rem, 4.5vw, 3.5rem);
+  align-items: start;
+}
+
+.ep-contact-page__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* Dark Charcoal Atelier Concierge Card */
+.ep-contact-card {
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  border: 1px solid rgba(196, 164, 124, 0.24);
+  border-radius: 0 28px 0 28px;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.ep-contact-card__profile {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.ep-contact-card__avatar {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1.5px solid var(--color-bronze);
+  flex-shrink: 0;
+  background-color: var(--color-charcoal-soft);
+}
+
+.ep-contact-card__avatar-img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.ep-contact-card__eyebrow {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-bronze);
+  margin-bottom: 0.25rem;
+}
+
+.ep-contact-card__name {
+  font-family: var(--font-serif-stack);
+  font-size: 1.9rem;
+  line-height: 1.05;
+  color: var(--color-warm-white);
+}
+
+.ep-contact-card__role {
+  font-size: 0.8rem;
+  color: var(--color-beige);
+  margin-top: 0.2rem;
+}
+
+.ep-contact-card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ep-contact-channel {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.88rem 1rem;
+  border: 1px solid var(--border-dark);
+  border-radius: 12px;
+  color: var(--color-warm-white);
+  background-color: rgba(255, 255, 255, 0.02);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.ep-contact-channel--highlight {
+  border-color: rgba(196, 164, 124, 0.42);
+  background-color: rgba(196, 164, 124, 0.08);
+}
+
+.ep-contact-channel:hover {
+  border-color: var(--color-bronze);
+  background-color: rgba(196, 164, 124, 0.14);
+  transform: translateY(-1px);
+}
+
+.ep-contact-channel__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(196, 164, 124, 0.38);
+  background-color: rgba(196, 164, 124, 0.12);
+  color: var(--color-bronze);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ep-contact-channel__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ep-contact-channel__text span {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-muted-on-dark);
+}
+
+.ep-contact-channel__text strong {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-warm-white);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ep-contact-channel__arrow {
+  color: var(--color-bronze);
+  flex-shrink: 0;
+}
+
+.ep-contact-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-dark);
+  font-size: 0.82rem;
+  color: var(--color-muted-on-dark);
+}
+
+.ep-contact-meta-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.55;
+}
+
+.ep-contact-meta-row svg {
+  color: var(--color-bronze);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+/* Advisory Coverage Ledger */
+.ep-contact-locations {
+  background-color: var(--color-warm-white);
+  border: 1px solid var(--border-light-strong);
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+
+.ep-contact-locations h3 {
+  font-family: var(--font-serif-stack);
+  font-size: 1.55rem;
+  color: var(--color-charcoal);
+  margin: 0.35rem 0 1rem;
+}
+
+.ep-contact-locations ul {
+  border-top: 1px solid var(--border-light);
+}
+
+.ep-contact-locations li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.72rem 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.86rem;
+}
+
+.ep-contact-locations__idx {
+  font-family: var(--font-serif-stack);
+  font-size: 0.98rem;
+  color: var(--color-bronze-deep);
+}
+
+.ep-contact-locations strong {
+  font-weight: 500;
+  color: var(--color-charcoal);
+}
+
+.ep-contact-locations__region {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-bronze-deep);
+}
+
+@media (max-width: 960px) {
+  .ep-contact-page__header,
+  .ep-contact-page__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ep-contact-page__hero {
+    padding-top: calc(var(--header-height) + 1.5rem);
+    padding-bottom: 1.75rem;
+  }
+  .ep-contact-page__body {
+    padding-top: 1.5rem;
+  }
+  .ep-contact-card {
+    border-radius: 0 20px 0 20px;
+    padding: 1.25rem;
+  }
+}

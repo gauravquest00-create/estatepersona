@@ -1,0 +1,42 @@
+{
+  "primaryLinks": [
+    {
+      "label": "Home",
+      "href": "/",
+      "visible": true
+    },
+    {
+      "label": "Properties",
+      "href": "/properties",
+      "visible": true
+    },
+    {
+      "label": "Sold Portfolio",
+      "href": "/sold-properties",
+      "visible": true
+    },
+    {
+      "label": "About",
+      "href": "/about",
+      "visible": true
+    },
+    {
+      "label": "Testimonials",
+      "href": "/testimonials",
+      "visible": true
+    },
+    {
+      "label": "Contact",
+      "href": "/contact",
+      "visible": true
+    }
+  ],
+  "primaryCta": {
+    "label": "Book a Meeting",
+    "href": "/contact#appointment"
+  },
+  "secondaryCta": {
+    "label": "Chat on WhatsApp",
+    "type": "whatsapp"
+  }
+}

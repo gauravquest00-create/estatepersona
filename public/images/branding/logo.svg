@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none">
+  <path d="M12 36V18C12 11.3726 17.3726 6 24 6C30.6274 6 36 11.3726 36 18V36" stroke="#A9875C" stroke-width="1.5"/>
+  <path d="M18 36V21C18 17.6863 20.6863 15 24 15C27.3137 15 30 17.6863 30 21V36" stroke="#A9875C" stroke-width="1.2"/>
+  <line x1="8" y1="36" x2="40" y2="36" stroke="#A9875C" stroke-width="1.5"/>
+  <text x="52" y="25" font-family="Georgia, serif" font-size="18" letter-spacing="2.5" fill="currentColor">ESTATEPERSONA</text>
+  <text x="53" y="36" font-family="sans-serif" font-size="7.5" letter-spacing="3.2" fill="#A9875C">PRIVATE ADVISORY</text>
+</svg>

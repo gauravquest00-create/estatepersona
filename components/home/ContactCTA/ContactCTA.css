@@ -1,0 +1,120 @@
+.ep-cta {
+  position: relative;
+  min-height: clamp(340px, 46vh, 450px);
+  display: flex;
+  align-items: center;
+  padding: clamp(4rem, 7vw, 6.5rem) 0;
+  color: var(--color-warm-white);
+  overflow: hidden;
+  background-color: var(--color-charcoal);
+}
+
+.ep-cta__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.ep-cta__bg-img {
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.ep-cta__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 18, 14, 0.92) 0%,
+    rgba(20, 18, 14, 0.62) 42%,
+    rgba(20, 18, 14, 0.16) 72%,
+    rgba(20, 18, 14, 0.72) 100%
+  );
+}
+
+.ep-cta__container {
+  position: relative;
+  z-index: 2;
+}
+
+.ep-cta__content {
+  max-width: 33rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.ep-cta__eyebrow {
+  color: var(--color-bronze);
+}
+
+.ep-cta__headline {
+  font-family: var(--font-serif-stack);
+  font-size: clamp(2.05rem, 3.6vw, 3.2rem);
+  line-height: 1.02;
+  color: var(--color-warm-white);
+}
+
+.ep-cta__desc {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-beige);
+}
+
+.ep-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.65rem;
+}
+
+.ep-cta__primary-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.65rem;
+  border-radius: 999px;
+  background-color: var(--color-bronze);
+  color: var(--color-charcoal);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.ep-cta__primary-pill:hover {
+  background-color: var(--color-warm-white);
+  transform: translateY(-1px);
+}
+
+.ep-cta__whatsapp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1.55rem;
+  border-radius: 999px;
+  background-color: rgba(20, 18, 14, 0.55);
+  border: 1px solid var(--border-dark-strong);
+  color: var(--color-warm-white);
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.ep-cta__whatsapp-pill:hover {
+  background-color: var(--color-warm-white);
+  border-color: var(--color-warm-white);
+  color: var(--color-charcoal);
+}
+
+@media (max-width: 600px) {
+  .ep-cta__actions {
+    width: 100%;
+  }
+  .ep-cta__primary-pill,
+  .ep-cta__whatsapp-pill {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,23 @@
+.ep-scroll-top {
+  position: fixed;
+  right: clamp(1rem, 2.5vw, 2rem);
+  bottom: clamp(4.75rem, 6.5vw, 5.75rem);
+  z-index: 88;
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-warm-white);
+  color: var(--color-charcoal);
+  border: 1px solid var(--border-light-strong);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.ep-scroll-top:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,82 @@
+{
+  "brandName": "EstatePersona",
+  "monogram": "EP",
+  "brandWatermark": "ESTATEPERSONA",
+  "websiteUrl": "https://estatepersona.gauravwebtech.com",
+  "tagline": "More Than Properties. A Trusted Partner in Your Real Estate Journey.",
+  "shortSlogan": "Real Estate. Personally.",
+  "logo": "/images/branding/logo.svg",
+  "favicon": "/icons/favicon.svg",
+  "consultantDesignation": "Real Estate Consultant",
+  "phone": "+91 9711772582",
+  "phoneHref": "tel:+919711772582",
+  "email": "gauravestate87@gmail.com",
+  "whatsappNumber": "918130839987",
+  "whatsappDefaultMessage": "Hello Rahul, I came across EstatePersona and would like to book a private real estate consultation.",
+  "officeLocation": "Golf Course Road, Gurugram & South Delhi (By Appointment Only)",
+  "workingHours": "Monday – Saturday, 10:00 AM – 7:00 PM IST",
+  "currency": {
+    "code": "INR",
+    "symbol": "₹",
+    "locale": "en-IN"
+  },
+  "language": "en",
+  "homepage": {
+    "heroEyebrow": "REAL ESTATE CONSULTANT",
+    "heroTitleLine1": "More Than",
+    "heroTitleLine2": "Properties.",
+    "heroSubtitle": "A Trusted Partner in Your Real Estate Journey.",
+    "heroPrimaryCtaLabel": "Explore My Portfolio",
+    "heroSecondaryCtaLabel": "Watch Intro",
+    "heroImage": "/images/architecture/hero-villa-dusk.jpg",
+    "featuredTitle": "Featured Properties",
+    "featuredSubtitle": "Handpicked luxury properties for discerning buyers.",
+    "featuredArchImage": "/images/properties/aurelia-penthouse.jpg",
+    "achievementCenterMotto": "BUILDING BETTER TOMORROW",
+    "soldEyebrow": "OUR SUCCESS STORIES",
+    "soldTitle": "Sold Portfolio",
+    "soldSubtitle": "A legacy of successful transactions and satisfied clients.",
+    "soldCtaLabel": "View Sold Properties",
+    "soldCardNote": "Another dream successfully delivered.",
+    "testimonialsEyebrow": "CLIENT TESTIMONIALS",
+    "testimonialsTitle": "What Our Clients Say",
+    "testimonialsSubtitle": "Real stories. Real experiences.",
+    "ctaEyebrow": "LET'S CONNECT",
+    "ctaTitle": "Your Dream Property Awaits",
+    "ctaSubtitle": "Get in touch for personalised guidance and exclusive listings.",
+    "ctaPrimaryLabel": "Book a Meeting",
+    "ctaSecondaryLabel": "Chat on WhatsApp",
+    "ctaImage": "/images/architecture/cta-arch-corridor.jpg"
+  },
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "label": "LinkedIn",
+      "url": ""
+    },
+    {
+      "platform": "Instagram",
+      "label": "Instagram",
+      "url": ""
+    },
+    {
+      "platform": "YouTube",
+      "label": "YouTube",
+      "url": ""
+    }
+  ],
+  "features": {
+    "showAchievements": true,
+    "showSoldPortfolio": true,
+    "showTestimonials": true,
+    "showConsultantStory": false,
+    "showWhatsAppFloating": true,
+    "showDemoNotice": true
+  },
+  "legal": {
+    "copyrightHolder": "EstatePersona",
+    "designerCredit": "Designed by GauravWebTech",
+    "designerUrl": "",
+    "demoDisclaimer": "Concept portfolio template. Sample consultant profile, properties, figures, and testimonials are illustrative demo data customizable via config/*.json and data/*.json."
+  }
+}
